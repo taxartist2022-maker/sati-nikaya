@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사띠 니까야 독송 아카이브</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&family=Nanum+Brush+Script&family=Noto+Serif:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--paper:#ffffff;--ink:#1c2b44;--soft:#2a3a52;--muted:#4a5a72;
+--accent:#1f4e80;--seal:#a8322a;--sky:#8fc1ea;--mist:#eaf3fb;--rule:#b9cde2;
+--fs:19px}
+@supports(color:light-dark(red,red)){:root{--paper:light-dark(#ffffff,#0f1a2b);--ink:light-dark(#1c2b44,#e6edf6);--soft:light-dark(#2a3a52,#c9d5e4);--muted:light-dark(#4a5a72,#9fb0c6);
+--accent:light-dark(#1f4e80,#8fbbe8);--seal:light-dark(#a8322a,#ec9188);--sky:light-dark(#8fc1ea,#1f3a5c);--mist:light-dark(#eaf3fb,#16253a);--rule:light-dark(#b9cde2,#2c4462);}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 "Gowun Batang","Noto Serif KR",serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(4vw,16px)}
+.cover{background:var(--sky);position:relative;overflow:hidden}
+.cover .art{position:absolute;left:calc(max(4vw,16px) + max(0px,(100% - 860px)/2));top:14px;width:min(38vw,270px)}
+.cover .in{position:relative;max-width:860px;margin:0 auto;padding:clamp(150px,22vw,200px) max(4vw,16px) 28px}
+.series{font:14px "Gowun Dodum",sans-serif;color:var(--ink);margin:0}
+h1{font:400 clamp(40px,7vw,56px)/1.05 "Nanum Brush Script",cursive;margin:6px 0 4px;text-wrap:balance}
+.brand{font:15px "Gowun Dodum",sans-serif;color:var(--accent);margin:0 0 20px}
+.prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.prog div{background:var(--paper);border-radius:12px;padding:12px 14px}
+.prog b{display:block;font:13px "Gowun Dodum",sans-serif;color:var(--seal);font-weight:400}
+.prog span{font-size:17px}
+.bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-top:10px;padding-bottom:10px}
+.chip{font:14px "Gowun Dodum",sans-serif;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border:1px solid var(--rule);border-radius:20px;cursor:pointer;color:var(--ink);background:var(--paper)}
+.chip input{accent-color:var(--accent);width:16px;height:16px}
+.chip:has(input:checked){background:var(--mist);border-color:var(--accent);color:var(--accent)}
+button.chip{min-width:40px;justify-content:center}
+.jump{display:flex;gap:6px;align-items:center;font:14px "Gowun Dodum",sans-serif}
+.jump input{font:16px "Gowun Dodum",sans-serif;width:6.5em;min-height:40px;padding:0 10px;border:1px solid var(--rule);border-radius:20px;background:var(--paper);color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav.toc{background:var(--paper);border-radius:12px;padding:14px 16px;margin:0 0 12px;font:16px/1.5 "Gowun Dodum",sans-serif}
+nav.toc h2{font:400 20px "Gowun Dodum",sans-serif;color:var(--seal);margin:0 0 8px}
+nav.toc a{color:var(--accent);display:block;padding:9px 0;text-decoration:underline;text-underline-offset:4px}
+nav.toc .go{background:#1f4e80;color:#fff;border-radius:10px;padding:12px 14px;font-size:18px;text-decoration:none}
+nav.toc small{font-size:14px;white-space:nowrap}
+nav.toc ul{list-style:none;margin:0;padding:0}nav.toc p{margin:8px 0 0;color:var(--muted);font-size:14px}
+.top{position:fixed;right:14px;bottom:14px;z-index:6;background:#1f4e80;color:#fff;text-decoration:none;font:15px "Gowun Dodum",sans-serif;padding:11px 16px;border-radius:22px}
+html:not(.js) .bar{display:none}
+.sess{padding:36px 0 8px}
+.sess h2{font-size:27px;color:var(--accent);margin:0;padding-bottom:6px;border-bottom:2px solid var(--seal)}
+.meta{font:14px "Gowun Dodum",sans-serif;color:var(--muted);margin:8px 0 0}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;background:var(--mist);color:var(--accent);margin-left:6px}
+.vg h3{font-size:21px;margin:34px 0 8px}.vg h3 small{font:14px "Noto Serif",serif;color:var(--muted);margin-left:8px}
+.sum{background:var(--mist);border-radius:12px;padding:12px 16px;margin:0 0 8px}
+.sum p{margin:0;font-size:15px;line-height:1.7;color:var(--soft)}.sum p+p{margin-top:4px}
+.sum b{font:13px "Gowun Dodum",sans-serif;color:var(--seal);font-weight:400;display:block;margin-bottom:2px}
+.su{padding:22px 0;border-bottom:1px dashed var(--rule)}
+.no{font:13px "Gowun Dodum",sans-serif;color:var(--seal);margin:0 0 6px}
+.no a{color:inherit;text-decoration:none}
+.ko p{font-size:var(--fs);line-height:1.8;margin:0 0 8px}
+.ko b{color:var(--accent)}
+.end{color:var(--muted)}
+.vend{color:var(--muted);font-size:var(--fs);margin:12px 0 0}
+.pl{margin:12px 0 0;padding-left:14px;border-left:0}
+.pl .row{margin:0 0 10px}
+.pli{font:calc(var(--fs) - 3px)/1.7 "Noto Serif",serif;color:var(--soft);display:block}
+.hg{font:calc(var(--fs) - 2px)/1.7 "Gowun Dodum",sans-serif;color:var(--accent);display:block}
+.key{font-size:14px;line-height:1.7;color:var(--ink);margin:10px 0 0}.key strong{margin-right:6px}
+.key i{font:normal 14px "Noto Serif",serif}
+body:not(.L-ko) .ko,body:not(.L-pli) .pli,body:not(.L-hg) .hg,body:not(.L-key) .key{display:none}
+body:not(.L-pli):not(.L-hg) .pl{display:none}
+.rec{padding:40px 0 20px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--mist);color:var(--accent);font:400 14px "Gowun Dodum",sans-serif}
+.notes{font-size:14px;line-height:1.75;color:var(--soft)}
+.notes h4{font:15px "Gowun Dodum",sans-serif;color:var(--accent);margin:24px 0 4px;font-weight:400}
+footer{font:13px "Gowun Dodum",sans-serif;color:var(--muted);padding:20px 0 40px;border-top:1px solid var(--rule);margin-top:20px}
+.flash{animation:fl 1.6s ease-out}@keyframes fl{from{background:var(--mist)}to{background:transparent}}
+@media (prefers-reduced-motion:reduce){.flash{animation:none}}
+@media(max-width:600px){html{scroll-padding-top:12px}.bar{position:static}.prog{grid-template-columns:1fr}.cover .in{padding-top:130px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--accent);font-family:"Gowun Dodum",sans-serif}}
+@media print{.top,.bar,.cover .art{display:none}.cover{background:none}}
+</style></head>
+<body class="L-ko L-pli L-hg L-key">
+<header class="cover">
+<svg class="art" viewBox="0 0 320 170" aria-hidden="true"><circle cx="244" cy="58" r="34" fill="#fff4d6"/><ellipse cx="150" cy="152" rx="150" ry="14" fill="#5f9bcb"/><g fill="#f6c9cf" stroke="#c9808c" stroke-width="1.5"><path d="M110 146C70 142 52 118 48 98c26 4 50 20 62 48z"/><path d="M110 146c40-4 58-28 62-48-26 4-50 20-62 48z"/><path d="M110 146C84 130 74 104 78 78c20 14 32 38 32 68z"/><path d="M110 146c26-16 36-42 32-68-20 14-32 38-32 68z"/><path d="M110 146c-18-24-18-56 0-82 18 26 18 58 0 82z" fill="#fbe3e6"/></g><path d="M58 148q52 16 104 0-20 18-52 18t-52-18z" fill="#3f7f5f"/></svg>
+<div class="in">
+<p class="series">수행공동체 사띠 · 정기 줌법회</p>
+<h1>앙굿따라 니까야 독송 아카이브</h1>
+<p class="brand">Sati [사띠] · Here &amp; now mindfulness</p>
+<nav class="toc" id="toc" aria-label="목차"><h2>목차</h2>
+<a class="go" href="#s2">제2회 바로가기 <small>12월 26일 · AN 1.21–1.40</small></a>
+<ul><li><a href="#v3">제3품 다루기 힘듦의 품 <small>AN 1.21–1.30</small></a></li>
+<li><a href="#v4">제4품 길들지 않음의 품 <small>AN 1.31–1.40</small></a></li></ul>
+<p>지난 회차</p>
+<ul><li><a href="#s1">제1회 <small>AN 1.1–1.20</small></a></li><li><a href="#record">진도 기록</a></li></ul></nav>
+<div class="prog" id="prog"><div><b>읽은 경</b><span>AN 1.1 – 1.20</span></div><div><b>다음 법회</b><span>제2회 · 2026년 12월 26일(토)</span></div><div><b>다음 시작 경</b><span>AN 1.21</span></div></div>
+</div></header>
+<div class="bar"><div class="wrap">
+<label class="chip"><input type="checkbox" data-l="ko" checked>한글 독송</label>
+<label class="chip"><input type="checkbox" data-l="pli" checked>빠알리</label>
+<label class="chip"><input type="checkbox" data-l="hg" checked>한글 음역</label>
+<label class="chip"><input type="checkbox" data-l="key" checked>핵심어</label>
+<span class="jump"><button class="chip" id="fsm" aria-label="글자 작게">가−</button><button class="chip" id="fsp" aria-label="글자 크게">가+</button></span>
+<form class="jump" id="jf"><label for="jn">경 번호</label><input id="jn" inputmode="decimal" placeholder="1.21"><button class="chip">이동</button></form>
+</div></div>
+<main class="wrap">
+<div id="body"><section class="sess" id="s1"><h2>제1회 · AN 1.1–1.20</h2>
+<p class="meta">2026년 11월 28일(토) <span class="tag">완독</span><span class="tag">반떼 검토 전 초안</span> · 원문 SuttaCentral Mahāsaṅgīti</p><div class="vg" id="v1"><h3>제1품 · 형색 등의 품 (AN 1.1–1.10)<small>Rūpādivagga</small></h3>
+<div class="sum"><b>해설 요약</b><p>다섯 감각 대상(형색·소리·냄새·맛·감촉)이 두 방향(여자→남자 1.1–1.5, 남자→여자 1.6–1.10)으로 완전히 대칭을 이룹니다.</p><p>어느 한 성을 탓하는 가르침이 아니라, 감각적 끌림이 누구의 마음이든 사로잡는다는 점을 보입니다. 감각의 문 단속과 이어 읽을 수 있습니다.</p></div><article class="su" id="an-1-1"><p class="no"><a href="#an-1-1">AN 1.1 · 형색</a></p>
+<div class="ko"><p>이와 같이 저는 들었습니다.</p><p>한때 세존께서는 사왓티의 제따 숲, 아나타삔디까의 원림에 머무셨습니다.</p><p>그때 세존께서 비구들을 부르셨습니다. “비구들이여.”</p><p>“존자시여.” 하고 그 비구들은 세존께 대답하였습니다.</p><p>세존께서는 이렇게 말씀하셨습니다.</p><p>“비구들이여, 나는 남자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 여자의 <b>형색</b> 같은 다른 단 하나의 <b>형색</b>도 찾아보지 못한다.</p><p>비구들이여, 여자의 <b>형색</b>은 남자의 마음을 사로잡아 머문다.”</p><p class="end">첫 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">Evaṁ me sutaṁ — ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.</span><span class="hg">에왕 메 수땅 — 에깡 사마양 바가와 사왓티양 위하라띠 제따와네 아나타삔디깟사 아라메.</span></p><p class="row"><span class="pli">Tatra kho bhagavā bhikkhū āmantesi:</span><span class="hg">땃라 코 바가와 빅쿠 아만떼시:</span></p><p class="row"><span class="pli">“bhikkhavo”ti.</span><span class="hg">“빅카워”띠.</span></p><p class="row"><span class="pli">“Bhadante”ti te bhikkhū bhagavato paccassosuṁ.</span><span class="hg">“바단떼”띠 떼 빅쿠 바가와또 빳짯소숭.</span></p><p class="row"><span class="pli">Bhagavā etadavoca:</span><span class="hg">바가와 에따다워짜:</span></p><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekarūpampi samanupassāmi yaṁ evaṁ purisassa cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, itthirūpaṁ.</span><span class="hg">“나항, 빅카웨, 안냥 에까루빰삐 사마누빳사미 양 에왕 뿌리삿사 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 잇티루빵.</span></p><p class="row"><span class="pli">Itthirūpaṁ, bhikkhave, purisassa cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">잇티루빵, 빅카웨, 뿌리삿사 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Paṭhamaṁ.</span><span class="hg">빠타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>evaṁ me sutaṁ</i> 이와 같이 저는 들었다 · <i>samanupassāmi</i> 두루 살펴본다 · <i>pariyādāya tiṭṭhati</i> 사로잡아 머문다</p>
+</article><article class="su" id="an-1-2"><p class="no"><a href="#an-1-2">AN 1.2 · 소리</a></p>
+<div class="ko"><p>“비구들이여, 나는 남자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 여자의 <b>소리</b> 같은 다른 단 하나의 <b>소리</b>도 찾아보지 못한다.</p><p>비구들이여, 여자의 <b>소리</b>는 남자의 마음을 사로잡아 머문다.”</p><p class="end">두 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekasaddampi samanupassāmi yaṁ evaṁ purisassa cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, itthisaddo.</span><span class="hg">“나항, 빅카웨, 안냥 에까삿담삐 사마누빳사미 양 에왕 뿌리삿사 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 잇티삿도.</span></p><p class="row"><span class="pli">Itthisaddo, bhikkhave, purisassa cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">잇티삿도, 빅카웨, 뿌리삿사 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Dutiyaṁ.</span><span class="hg">두띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>itthisaddo</i> 여자의 소리</p>
+</article><article class="su" id="an-1-3"><p class="no"><a href="#an-1-3">AN 1.3 · 냄새</a></p>
+<div class="ko"><p>“비구들이여, 나는 남자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 여자의 <b>냄새</b> 같은 다른 단 하나의 <b>냄새</b>도 찾아보지 못한다.</p><p>비구들이여, 여자의 <b>냄새</b>는 남자의 마음을 사로잡아 머문다.”</p><p class="end">세 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekagandhampi samanupassāmi yaṁ evaṁ purisassa cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, itthigandho.</span><span class="hg">“나항, 빅카웨, 안냥 에까간담삐 사마누빳사미 양 에왕 뿌리삿사 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 잇티간도.</span></p><p class="row"><span class="pli">Itthigandho, bhikkhave, purisassa cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">잇티간도, 빅카웨, 뿌리삿사 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Tatiyaṁ.</span><span class="hg">따띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>itthigandho</i> 여자의 냄새</p>
+</article><article class="su" id="an-1-4"><p class="no"><a href="#an-1-4">AN 1.4 · 맛</a></p>
+<div class="ko"><p>“비구들이여, 나는 남자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 여자의 <b>맛</b> 같은 다른 단 하나의 <b>맛</b>도 찾아보지 못한다.</p><p>비구들이여, 여자의 <b>맛</b>은 남자의 마음을 사로잡아 머문다.”</p><p class="end">네 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekarasampi samanupassāmi yaṁ evaṁ purisassa cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, itthiraso.</span><span class="hg">“나항, 빅카웨, 안냥 에까라삼삐 사마누빳사미 양 에왕 뿌리삿사 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 잇티라소.</span></p><p class="row"><span class="pli">Itthiraso, bhikkhave, purisassa cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">잇티라소, 빅카웨, 뿌리삿사 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Catutthaṁ.</span><span class="hg">짜뚯탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>itthiraso</i> 여자의 맛</p>
+</article><article class="su" id="an-1-5"><p class="no"><a href="#an-1-5">AN 1.5 · 감촉</a></p>
+<div class="ko"><p>“비구들이여, 나는 남자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 여자의 <b>감촉</b> 같은 다른 단 하나의 <b>감촉</b>도 찾아보지 못한다.</p><p>비구들이여, 여자의 <b>감촉</b>은 남자의 마음을 사로잡아 머문다.”</p><p class="end">다섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekaphoṭṭhabbampi samanupassāmi yaṁ evaṁ purisassa cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, itthiphoṭṭhabbo.</span><span class="hg">“나항, 빅카웨, 안냥 에까폿탑밤삐 사마누빳사미 양 에왕 뿌리삿사 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 잇티폿탑보.</span></p><p class="row"><span class="pli">Itthiphoṭṭhabbo, bhikkhave, purisassa cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">잇티폿탑보, 빅카웨, 뿌리삿사 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Pañcamaṁ.</span><span class="hg">빤짜망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>itthiphoṭṭhabbo</i> 여자의 감촉</p>
+</article><article class="su" id="an-1-6"><p class="no"><a href="#an-1-6">AN 1.6 · 형색</a></p>
+<div class="ko"><p>“비구들이여, 나는 여자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 남자의 <b>형색</b> 같은 다른 단 하나의 <b>형색</b>도 찾아보지 못한다.</p><p>비구들이여, 남자의 <b>형색</b>은 여자의 마음을 사로잡아 머문다.”</p><p class="end">여섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekarūpampi samanupassāmi yaṁ evaṁ itthiyā cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, purisarūpaṁ.</span><span class="hg">“나항, 빅카웨, 안냥 에까루빰삐 사마누빳사미 양 에왕 잇티야 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 뿌리사루빵.</span></p><p class="row"><span class="pli">Purisarūpaṁ, bhikkhave, itthiyā cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">뿌리사루빵, 빅카웨, 잇티야 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Chaṭṭhaṁ.</span><span class="hg">찻탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>purisarūpaṁ</i> 남자의 형색 · <i>itthiyā</i> 여자의</p>
+</article><article class="su" id="an-1-7"><p class="no"><a href="#an-1-7">AN 1.7 · 소리</a></p>
+<div class="ko"><p>“비구들이여, 나는 여자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 남자의 <b>소리</b> 같은 다른 단 하나의 <b>소리</b>도 찾아보지 못한다.</p><p>비구들이여, 남자의 <b>소리</b>는 여자의 마음을 사로잡아 머문다.”</p><p class="end">일곱 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekasaddampi samanupassāmi yaṁ evaṁ itthiyā cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, purisasaddo.</span><span class="hg">“나항, 빅카웨, 안냥 에까삿담삐 사마누빳사미 양 에왕 잇티야 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 뿌리사삿도.</span></p><p class="row"><span class="pli">Purisasaddo, bhikkhave, itthiyā cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">뿌리사삿도, 빅카웨, 잇티야 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Sattamaṁ.</span><span class="hg">삿따망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>purisasaddo</i> 남자의 소리</p>
+</article><article class="su" id="an-1-8"><p class="no"><a href="#an-1-8">AN 1.8 · 냄새</a></p>
+<div class="ko"><p>“비구들이여, 나는 여자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 남자의 <b>냄새</b> 같은 다른 단 하나의 <b>냄새</b>도 찾아보지 못한다.</p><p>비구들이여, 남자의 <b>냄새</b>는 여자의 마음을 사로잡아 머문다.”</p><p class="end">여덟 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekagandhampi samanupassāmi yaṁ evaṁ itthiyā cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, purisagandho.</span><span class="hg">“나항, 빅카웨, 안냥 에까간담삐 사마누빳사미 양 에왕 잇티야 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 뿌리사간도.</span></p><p class="row"><span class="pli">Purisagandho, bhikkhave, itthiyā cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">뿌리사간도, 빅카웨, 잇티야 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Aṭṭhamaṁ.</span><span class="hg">앗타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>purisagandho</i> 남자의 냄새</p>
+</article><article class="su" id="an-1-9"><p class="no"><a href="#an-1-9">AN 1.9 · 맛</a></p>
+<div class="ko"><p>“비구들이여, 나는 여자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 남자의 <b>맛</b> 같은 다른 단 하나의 <b>맛</b>도 찾아보지 못한다.</p><p>비구들이여, 남자의 <b>맛</b>은 여자의 마음을 사로잡아 머문다.”</p><p class="end">아홉 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekarasampi samanupassāmi yaṁ evaṁ itthiyā cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, purisaraso.</span><span class="hg">“나항, 빅카웨, 안냥 에까라삼삐 사마누빳사미 양 에왕 잇티야 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 뿌리사라소.</span></p><p class="row"><span class="pli">Purisaraso, bhikkhave, itthiyā cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">뿌리사라소, 빅카웨, 잇티야 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Navamaṁ.</span><span class="hg">나와망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>purisaraso</i> 남자의 맛</p>
+</article><article class="su" id="an-1-10"><p class="no"><a href="#an-1-10">AN 1.10 · 감촉</a></p>
+<div class="ko"><p>“비구들이여, 나는 여자의 마음을 이토록 사로잡아 머무는 것으로, 비구들이여, 남자의 <b>감촉</b> 같은 다른 단 하나의 <b>감촉</b>도 찾아보지 못한다.</p><p>비구들이여, 남자의 <b>감촉</b>은 여자의 마음을 사로잡아 머문다.”</p><p class="end">열 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekaphoṭṭhabbampi samanupassāmi yaṁ evaṁ itthiyā cittaṁ pariyādāya tiṭṭhati yathayidaṁ, bhikkhave, purisaphoṭṭhabbo.</span><span class="hg">“나항, 빅카웨, 안냥 에까폿탑밤삐 사마누빳사미 양 에왕 잇티야 찟땅 빠리야다야 띳타띠 야타이당, 빅카웨, 뿌리사폿탑보.</span></p><p class="row"><span class="pli">Purisaphoṭṭhabbo, bhikkhave, itthiyā cittaṁ pariyādāya tiṭṭhatī”ti.</span><span class="hg">뿌리사폿탑보, 빅카웨, 잇티야 찟땅 빠리야다야 띳타띠”띠.</span></p><p class="row"><span class="pli">Dasamaṁ.</span><span class="hg">다사망.</span></p><p class="row"><span class="pli">Rūpādivaggo paṭhamo.</span><span class="hg">루빠디왁고 빠타모.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>purisaphoṭṭhabbo</i> 남자의 감촉</p>
+<p class="vend">형색 등의 품이 첫째이다.</p></article></div><div class="vg" id="v2"><h3>제2품 · 장애를 버림 (AN 1.11–1.20)<small>Nīvaraṇappahānavagga</small></h3>
+<div class="sum"><b>해설 요약</b><p>다섯 장애가 자라는 조건(1.11–1.15)과 버려지는 조건(1.16–1.20)이 짝을 이룹니다.</p><p>갈림길은 대상보다 주의를 기울이는 방식, 곧 지혜로운 주의와 지혜롭지 않은 주의입니다.</p></div><article class="su" id="an-1-11"><p class="no"><a href="#an-1-11">AN 1.11 · 감각적 욕망이 일어나고 자라는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>감각적 욕망</b>이 일어나고, 이미 일어난 <b>감각적 욕망</b>이 더 크게 자라게 하는 데에 <b>매력적인 표상</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>매력적인 표상</b>에 지혜롭지 않게 주의를 기울이는 이에게는 아직 일어나지 않은 <b>감각적 욕망</b>이 일어나고, 이미 일어난 <b>감각적 욕망</b>이 더 크게 자란다.”</p><p class="end">첫 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppanno vā kāmacchando uppajjati uppanno vā kāmacchando bhiyyobhāvāya vepullāya saṁvattati yathayidaṁ, bhikkhave, subhanimittaṁ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤노 와 까맛찬도 웁빳자띠 웁빤노 와 까맛찬도 비요바와야 웨뿔라야 상왓따띠 야타이당, 빅카웨, 수바니밋땅.</span></p><p class="row"><span class="pli">Subhanimittaṁ, bhikkhave, ayoniso manasi karoto anuppanno ceva kāmacchando uppajjati uppanno ca kāmacchando bhiyyobhāvāya vepullāya saṁvattatī”ti.</span><span class="hg">수바니밋땅, 빅카웨, 아요니소 마나시 까로또 아눕빤노 쩨와 까맛찬도 웁빳자띠 웁빤노 짜 까맛찬도 비요바와야 웨뿔라야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Paṭhamaṁ.</span><span class="hg">빠타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>kāmacchanda</i> 감각적 욕망 · <i>subhanimitta</i> 매력적인 표상 · <i>ayoniso manasi karoti</i> 지혜롭지 않게 주의를 기울이다</p>
+</article><article class="su" id="an-1-12"><p class="no"><a href="#an-1-12">AN 1.12 · 악의가 일어나고 자라는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>악의</b>가 일어나고, 이미 일어난 <b>악의</b>가 더 크게 자라게 하는 데에 <b>반감을 일으키는 표상</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>반감을 일으키는 표상</b>에 지혜롭지 않게 주의를 기울이는 이에게는 아직 일어나지 않은 <b>악의</b>가 일어나고, 이미 일어난 <b>악의</b>가 더 크게 자란다.”</p><p class="end">두 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppanno vā byāpādo uppajjati uppanno vā byāpādo bhiyyobhāvāya vepullāya saṁvattati yathayidaṁ, bhikkhave, paṭighanimittaṁ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤노 와 뱌빠도 웁빳자띠 웁빤노 와 뱌빠도 비요바와야 웨뿔라야 상왓따띠 야타이당, 빅카웨, 빠띠가니밋땅.</span></p><p class="row"><span class="pli">Paṭighanimittaṁ, bhikkhave, ayoniso manasi karoto anuppanno ceva byāpādo uppajjati uppanno ca byāpādo bhiyyobhāvāya vepullāya saṁvattatī”ti.</span><span class="hg">빠띠가니밋땅, 빅카웨, 아요니소 마나시 까로또 아눕빤노 쩨와 뱌빠도 웁빳자띠 웁빤노 짜 뱌빠도 비요바와야 웨뿔라야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Dutiyaṁ.</span><span class="hg">두띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>byāpāda</i> 악의 · <i>paṭighanimitta</i> 반감을 일으키는 표상</p>
+</article><article class="su" id="an-1-13"><p class="no"><a href="#an-1-13">AN 1.13 · 혼침과 졸음이 일어나고 자라는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>혼침과 졸음</b>이 일어나고, 이미 일어난 <b>혼침과 졸음</b>이 더 크게 자라게 하는 데에 <b>싫증과 나태함, 하품, 식후의 나른함, 마음의 처짐</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>마음이 처진</b> 이에게는 아직 일어나지 않은 <b>혼침과 졸음</b>이 일어나고, 이미 일어난 <b>혼침과 졸음</b>이 더 크게 자란다.”</p><p class="end">세 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppannaṁ vā thinamiddhaṁ uppajjati uppannaṁ vā thinamiddhaṁ bhiyyobhāvāya vepullāya saṁvattati yathayidaṁ, bhikkhave, arati tandī vijambhitā bhattasammado cetaso ca līnattaṁ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤낭 와 티나밋당 웁빳자띠 웁빤낭 와 티나밋당 비요바와야 웨뿔라야 상왓따띠 야타이당, 빅카웨, 아라띠 딴디 위잠비따 밧따삼마도 쩨따소 짜 리낫땅.</span></p><p class="row"><span class="pli">Līnacittassa, bhikkhave, anuppannañceva thinamiddhaṁ uppajjati uppannañca thinamiddhaṁ bhiyyobhāvāya vepullāya saṁvattatī”ti.</span><span class="hg">리나찟땃사, 빅카웨, 아눕빤난쩨와 티나밋당 웁빳자띠 웁빤난짜 티나밋당 비요바와야 웨뿔라야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Tatiyaṁ.</span><span class="hg">따띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>thinamiddha</i> 혼침과 졸음 · <i>līnatta</i> 마음의 처짐</p>
+</article><article class="su" id="an-1-14"><p class="no"><a href="#an-1-14">AN 1.14 · 들뜸과 후회가 일어나고 자라는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>들뜸과 후회</b>가 일어나고, 이미 일어난 <b>들뜸과 후회</b>가 더 크게 자라게 하는 데에 <b>가라앉지 않은 마음</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>마음이 가라앉지 않은</b> 이에게는 아직 일어나지 않은 <b>들뜸과 후회</b>가 일어나고, 이미 일어난 <b>들뜸과 후회</b>가 더 크게 자란다.”</p><p class="end">네 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppannaṁ vā uddhaccakukkuccaṁ uppajjati uppannaṁ vā uddhaccakukkuccaṁ bhiyyobhāvāya vepullāya saṁvattati yathayidaṁ, bhikkhave, cetaso avūpasamo.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤낭 와 웃닷짜꾹꿋짱 웁빳자띠 웁빤낭 와 웃닷짜꾹꿋짱 비요바와야 웨뿔라야 상왓따띠 야타이당, 빅카웨, 쩨따소 아우빠사모.</span></p><p class="row"><span class="pli">Avūpasantacittassa, bhikkhave, anuppannañceva uddhaccakukkuccaṁ uppajjati uppannañca uddhaccakukkuccaṁ bhiyyobhāvāya vepullāya saṁvattatī”ti.</span><span class="hg">아우빠산따찟땃사, 빅카웨, 아눕빤난쩨와 웃닷짜꾹꿋짱 웁빳자띠 웁빤난짜 웃닷짜꾹꿋짱 비요바와야 웨뿔라야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Catutthaṁ.</span><span class="hg">짜뚯탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>uddhaccakukkucca</i> 들뜸과 후회 · <i>cetaso avūpasamo</i> 마음이 가라앉지 않음</p>
+</article><article class="su" id="an-1-15"><p class="no"><a href="#an-1-15">AN 1.15 · 의심이 일어나고 자라는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>의심</b>이 일어나고, 이미 일어난 <b>의심</b>이 더 크게 자라게 하는 데에 <b>지혜롭지 않은 주의</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>지혜롭지 않게</b> 주의를 기울이는 이에게는 아직 일어나지 않은 <b>의심</b>이 일어나고, 이미 일어난 <b>의심</b>이 더 크게 자란다.”</p><p class="end">다섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppannā vā vicikicchā uppajjati uppannā vā vicikicchā bhiyyobhāvāya vepullāya saṁvattati yathayidaṁ, bhikkhave, ayonisomanasikāro.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤나 와 위찌낏차 웁빳자띠 웁빤나 와 위찌낏차 비요바와야 웨뿔라야 상왓따띠 야타이당, 빅카웨, 아요니소마나시까로.</span></p><p class="row"><span class="pli">Ayoniso, bhikkhave, manasi karoto anuppannā ceva vicikicchā uppajjati uppannā ca vicikicchā bhiyyobhāvāya vepullāya saṁvattatī”ti.</span><span class="hg">아요니소, 빅카웨, 마나시 까로또 아눕빤나 쩨와 위찌낏차 웁빳자띠 웁빤나 짜 위찌낏차 비요바와야 웨뿔라야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Pañcamaṁ.</span><span class="hg">빤짜망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>vicikicchā</i> 의심 · <i>ayonisomanasikāra</i> 지혜롭지 않은 주의</p>
+</article><article class="su" id="an-1-16"><p class="no"><a href="#an-1-16">AN 1.16 · 감각적 욕망을 막고 버리는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>감각적 욕망</b>이 일어나지 않고, 이미 일어난 <b>감각적 욕망</b>이 버려지게 하는 데에 <b>매력적이지 않은 표상</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>매력적이지 않은 표상</b>에 지혜롭게 주의를 기울이는 이에게는 아직 일어나지 않은 <b>감각적 욕망</b>이 일어나지 않고, 이미 일어난 <b>감각적 욕망</b>이 버려진다.”</p><p class="end">여섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppanno vā kāmacchando nuppajjati uppanno vā kāmacchando pahīyati yathayidaṁ, bhikkhave, asubhanimittaṁ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤노 와 까맛찬도 눕빳자띠 웁빤노 와 까맛찬도 빠히야띠 야타이당, 빅카웨, 아수바니밋땅.</span></p><p class="row"><span class="pli">Asubhanimittaṁ, bhikkhave, yoniso manasi karoto anuppanno ceva kāmacchando nuppajjati uppanno ca kāmacchando pahīyatī”ti.</span><span class="hg">아수바니밋땅, 빅카웨, 요니소 마나시 까로또 아눕빤노 쩨와 까맛찬도 눕빳자띠 웁빤노 짜 까맛찬도 빠히야띠”띠.</span></p><p class="row"><span class="pli">Chaṭṭhaṁ.</span><span class="hg">찻탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>asubhanimitta</i> 매력적이지 않은 표상 · <i>yoniso</i> 지혜롭게</p>
+</article><article class="su" id="an-1-17"><p class="no"><a href="#an-1-17">AN 1.17 · 악의를 막고 버리는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>악의</b>가 일어나지 않고, 이미 일어난 <b>악의</b>가 버려지게 하는 데에 <b>자애에 의한 마음의 해탈</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>자애에 의한 마음의 해탈</b>에 지혜롭게 주의를 기울이는 이에게는 아직 일어나지 않은 <b>악의</b>가 일어나지 않고, 이미 일어난 <b>악의</b>가 버려진다.”</p><p class="end">일곱 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppanno vā byāpādo nuppajjati uppanno vā byāpādo pahīyati yathayidaṁ, bhikkhave, mettā cetovimutti.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤노 와 뱌빠도 눕빳자띠 웁빤노 와 뱌빠도 빠히야띠 야타이당, 빅카웨, 멧따 쩨또위뭇띠.</span></p><p class="row"><span class="pli">Mettaṁ, bhikkhave, cetovimuttiṁ yoniso manasi karoto anuppanno ceva byāpādo nuppajjati uppanno ca byāpādo pahīyatī”ti.</span><span class="hg">멧땅, 빅카웨, 쩨또위뭇띵 요니소 마나시 까로또 아눕빤노 쩨와 뱌빠도 눕빳자띠 웁빤노 짜 뱌빠도 빠히야띠”띠.</span></p><p class="row"><span class="pli">Sattamaṁ.</span><span class="hg">삿따망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>mettā cetovimutti</i> 자애에 의한 마음의 해탈</p>
+</article><article class="su" id="an-1-18"><p class="no"><a href="#an-1-18">AN 1.18 · 혼침과 졸음을 막고 버리는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>혼침과 졸음</b>이 일어나지 않고, 이미 일어난 <b>혼침과 졸음</b>이 버려지게 하는 데에 <b>착수하는 힘, 계속 힘쓰는 힘, 분발하는 힘</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>정진을 일으킨</b> 이에게는 아직 일어나지 않은 <b>혼침과 졸음</b>이 일어나지 않고, 이미 일어난 <b>혼침과 졸음</b>이 버려진다.”</p><p class="end">여덟 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppannaṁ vā thinamiddhaṁ nuppajjati uppannaṁ vā thinamiddhaṁ pahīyati yathayidaṁ, bhikkhave, ārambhadhātu nikkamadhātu parakkamadhātu.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤낭 와 티나밋당 눕빳자띠 웁빤낭 와 티나밋당 빠히야띠 야타이당, 빅카웨, 아람바다뚜 닉까마다뚜 빠락까마다뚜.</span></p><p class="row"><span class="pli">Āraddhavīriyassa, bhikkhave, anuppannañceva thinamiddhaṁ nuppajjati uppannañca thinamiddhaṁ pahīyatī”ti.</span><span class="hg">아랏다위리얏사, 빅카웨, 아눕빤난쩨와 티나밋당 눕빳자띠 웁빤난짜 티나밋당 빠히야띠”띠.</span></p><p class="row"><span class="pli">Aṭṭhamaṁ.</span><span class="hg">앗타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>ārambha·nikkama·parakkamadhātu</i> 착수·힘써 나아감·분발의 요소</p>
+</article><article class="su" id="an-1-19"><p class="no"><a href="#an-1-19">AN 1.19 · 들뜸과 후회를 막고 버리는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>들뜸과 후회</b>가 일어나지 않고, 이미 일어난 <b>들뜸과 후회</b>가 버려지게 하는 데에 <b>마음의 가라앉음</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>마음이 가라앉은</b> 이에게는 아직 일어나지 않은 <b>들뜸과 후회</b>가 일어나지 않고, 이미 일어난 <b>들뜸과 후회</b>가 버려진다.”</p><p class="end">아홉 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppannaṁ vā uddhaccakukkuccaṁ nuppajjati uppannaṁ vā uddhaccakukkuccaṁ pahīyati yathayidaṁ, bhikkhave, cetaso vūpasamo.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤낭 와 웃닷짜꾹꿋짱 눕빳자띠 웁빤낭 와 웃닷짜꾹꿋짱 빠히야띠 야타이당, 빅카웨, 쩨따소 우빠사모.</span></p><p class="row"><span class="pli">Vūpasantacittassa, bhikkhave, anuppannañceva uddhaccakukkuccaṁ nuppajjati uppannañca uddhaccakukkuccaṁ pahīyatī”ti.</span><span class="hg">우빠산따찟땃사, 빅카웨, 아눕빤난쩨와 웃닷짜꾹꿋짱 눕빳자띠 웁빤난짜 웃닷짜꾹꿋짱 빠히야띠”띠.</span></p><p class="row"><span class="pli">Navamaṁ.</span><span class="hg">나와망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>cetaso vūpasamo</i> 마음의 가라앉음</p>
+</article><article class="su" id="an-1-20"><p class="no"><a href="#an-1-20">AN 1.20 · 의심을 막고 버리는 조건</a></p>
+<div class="ko"><p>“비구들이여, 나는 아직 일어나지 않은 <b>의심</b>이 일어나지 않고, 이미 일어난 <b>의심</b>이 버려지게 하는 데에 <b>지혜로운 주의</b>만 한 다른 조건을 하나도 보지 못한다.</p><p>비구들이여, <b>지혜롭게</b> 주의를 기울이는 이에게는 아직 일어나지 않은 <b>의심</b>이 일어나지 않고, 이미 일어난 <b>의심</b>이 버려진다.”</p><p class="end">열 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṁ, bhikkhave, aññaṁ ekadhammampi samanupassāmi yena anuppannā vā vicikicchā nuppajjati uppannā vā vicikicchā pahīyati yathayidaṁ, bhikkhave, yonisomanasikāro.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 예나 아눕빤나 와 위찌낏차 눕빳자띠 웁빤나 와 위찌낏차 빠히야띠 야타이당, 빅카웨, 요니소마나시까로.</span></p><p class="row"><span class="pli">Yoniso, bhikkhave, manasi karoto anuppannā ceva vicikicchā nuppajjati uppannā ca vicikicchā pahīyatī”ti.</span><span class="hg">요니소, 빅카웨, 마나시 까로또 아눕빤나 쩨와 위찌낏차 눕빳자띠 웁빤나 짜 위찌낏차 빠히야띠”띠.</span></p><p class="row"><span class="pli">Dasamaṁ.</span><span class="hg">다사망.</span></p><p class="row"><span class="pli">Nīvaraṇappahānavaggo dutiyo.</span><span class="hg">니와라납빠하나왁고 두띠요.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>yonisomanasikāra</i> 지혜로운 주의</p>
+<p class="vend">‘장애를 버림’이 둘째 품이다.</p></article></div>
+</section>
+<section class="sess" id="s2"><h2>제2회 · AN 1.21–1.40</h2>
+<p class="meta">2026년 12월 26일(토) <span class="tag">예정</span><span class="tag">반떼 검토 전 초안</span> · 원문 Digital Pāli Reader · 제6차 결집본(VRI)</p><div class="vg" id="v3"><h3>제3품 · 다루기 힘듦의 품 (AN 1.21–1.30)<small>Akammaniyavagga</small></h3>
+<div class="sum"><b>해설 요약</b><p>비교의 기준이 ‘마음’ 하나로 고정됩니다. 닦지 않은 마음 ↔ 닦은 마음.</p><p>바뀌는 것은 덧붙는 말(드러남, 많이 익힘)과 결과(다루기, 해로움·이로움, 괴로움·행복)뿐입니다.</p></div><article class="su" id="an-1-21"><p class="no"><a href="#an-1-21">AN 1.21 · 다루기 힘든 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦지 않으면 이토록 <b>다루기 힘든</b> 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>닦지 않은</b> 마음은 <b>다루기 힘들다</b>.”</p><p class="end">첫 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ abhāvitaṃ akammaniyaṃ hoti yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아바위땅 아깜마니양 호띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, abhāvitaṃ akammaniyaṃ hotī”ti.</span><span class="hg">찟땅, 빅카웨, 아바위땅 아깜마니양 호띠”띠.</span></p><p class="row"><span class="pli">Paṭhamaṃ.</span><span class="hg">빠타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>abhāvita</i> 닦지 않은 · <i>akammaniya</i> 일에 맞지 않는, 다루기 힘든 · <i>citta</i> 마음</p>
+</article><article class="su" id="an-1-22"><p class="no"><a href="#an-1-22">AN 1.22 · 다루기 쉬운 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦으면 이토록 <b>다루기 쉬운</b> 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>닦은</b> 마음은 <b>다루기 쉽다</b>.”</p><p class="end">두 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ bhāvitaṃ kammaniyaṃ hoti yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 바위땅 깜마니양 호띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, bhāvitaṃ kammaniyaṃ hotī”ti.</span><span class="hg">찟땅, 빅카웨, 바위땅 깜마니양 호띠”띠.</span></p><p class="row"><span class="pli">Dutiyaṃ.</span><span class="hg">두띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>bhāvita</i> 닦은 · <i>kammaniya</i> 일에 맞는, 다루기 쉬운</p>
+</article><article class="su" id="an-1-23"><p class="no"><a href="#an-1-23">AN 1.23 · 큰 해로움으로 이끎</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦지 않으면 이토록 <b>큰 해로움으로 이끄는</b> 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>닦지 않은</b> 마음은 <b>큰 해로움으로 이끈다</b>.”</p><p class="end">세 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ abhāvitaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아바위땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, abhāvitaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아바위땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Tatiyaṃ.</span><span class="hg">따띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>mahato anatthāya</i> 큰 해로움으로 · <i>saṃvattati</i> 이끈다, 이어진다</p>
+</article><article class="su" id="an-1-24"><p class="no"><a href="#an-1-24">AN 1.24 · 큰 이로움으로 이끎</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦으면 이토록 <b>큰 이로움으로 이끄는</b> 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>닦은</b> 마음은 <b>큰 이로움으로 이끈다</b>.”</p><p class="end">네 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ bhāvitaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 바위땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, bhāvitaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 바위땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Catutthaṃ.</span><span class="hg">짜뚯탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>mahato atthāya</i> 큰 이로움으로</p>
+</article><article class="su" id="an-1-25"><p class="no"><a href="#an-1-25">AN 1.25 · 드러나지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦지 않고 <b>드러나지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, 닦지 않고 <b>드러나지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">다섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ abhāvitaṃ apātubhūtaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아바위땅 아빠뚜부땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, abhāvitaṃ apātubhūtaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아바위땅 아빠뚜부땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Pañcamaṃ.</span><span class="hg">빤짜망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>apātubhūta</i> 드러나지 않은</p>
+</article><article class="su" id="an-1-26"><p class="no"><a href="#an-1-26">AN 1.26 · 드러난 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦고 <b>드러나면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, 닦고 <b>드러난</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">여섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ bhāvitaṃ pātubhūtaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 바위땅 빠뚜부땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, bhāvitaṃ pātubhūtaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 바위땅 빠뚜부땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Chaṭṭhaṃ.</span><span class="hg">찻탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>pātubhūta</i> 드러난, 나타난</p>
+</article><article class="su" id="an-1-27"><p class="no"><a href="#an-1-27">AN 1.27 · 많이 익히지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦지 않고 <b>많이 익히지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, 닦지 않고 <b>많이 익히지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">일곱 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ abhāvitaṃ abahulīkataṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아바위땅 아바훌리까땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, abhāvitaṃ abahulīkataṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아바위땅 아바훌리까땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Sattamaṃ.</span><span class="hg">삿따망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>abahulīkata</i> 많이 익히지 않은 · <i>bahulīkaroti</i> 많이 하다, 거듭 익히다</p>
+</article><article class="su" id="an-1-28"><p class="no"><a href="#an-1-28">AN 1.28 · 많이 익힌 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦고 <b>많이 익히면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, 닦고 <b>많이 익힌</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">여덟 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ bhāvitaṃ bahulīkataṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 바위땅 바훌리까땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, bhāvitaṃ bahulīkataṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 바위땅 바훌리까땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Aṭṭhamaṃ.</span><span class="hg">앗타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>bahulīkata</i> 많이 익힌</p>
+</article><article class="su" id="an-1-29"><p class="no"><a href="#an-1-29">AN 1.29 · 괴로움을 가져옴</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦지 않고 많이 익히지 않으면 이토록 <b>괴로움을 가져오는</b> 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, 닦지 않고 많이 익히지 않은 마음은 <b>괴로움을 가져온다</b>.”</p><p class="end">아홉 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ abhāvitaṃ abahulīkataṃ dukkhādhivahaṃ hoti yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아바위땅 아바훌리까땅 둑카디와항 호띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, abhāvitaṃ abahulīkataṃ dukkhādhivahaṃ hotī”ti.</span><span class="hg">찟땅, 빅카웨, 아바위땅 아바훌리까땅 둑카디와항 호띠”띠.</span></p><p class="row"><span class="pli">Navamaṃ.</span><span class="hg">나와망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>dukkhādhivaha</i> 괴로움을 가져오는</p>
+</article><article class="su" id="an-1-30"><p class="no"><a href="#an-1-30">AN 1.30 · 행복을 가져옴</a></p>
+<div class="ko"><p>“비구들이여, 나는 닦고 많이 익히면 이토록 <b>행복을 가져오는</b> 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, 닦고 많이 익힌 마음은 <b>행복을 가져온다</b>.”</p><p class="end">열 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ bhāvitaṃ bahulīkataṃ sukhādhivahaṃ hoti yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 바위땅 바훌리까땅 수카디와항 호띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, bhāvitaṃ bahulīkataṃ sukhādhivahaṃ hotī”ti.</span><span class="hg">찟땅, 빅카웨, 바위땅 바훌리까땅 수카디와항 호띠”띠.</span></p><p class="row"><span class="pli">Dasamaṃ.</span><span class="hg">다사망.</span></p><p class="row"><span class="pli">Akammaniyavaggo tatiyo.</span><span class="hg">아깜마니야왁고 따띠요.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>sukhādhivaha</i> 행복을 가져오는 · <i>Akammaniyavaggo tatiyo</i> 다루기 힘듦의 품이 셋째</p>
+<p class="vend">다루기 힘듦의 품이 셋째이다.</p></article></div><div class="vg" id="v4"><h3>제4품 · 길들지 않음의 품 (AN 1.31–1.40)<small>Adantavagga</small></h3>
+<div class="sum"><b>해설 요약</b><p>길들임·지킴·보호·단속의 네 짝(1.31–1.38)을 마지막 두 경이 한데 묶습니다.</p><p>결과는 모두 큰 해로움 ↔ 큰 이로움이고, 마음에 붙는 말만 바뀝니다.</p></div><article class="su" id="an-1-31"><p class="no"><a href="#an-1-31">AN 1.31 · 길들지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>길들지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>길들지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">첫 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ adantaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아단땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, adantaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아단땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Paṭhamaṃ.</span><span class="hg">빠타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>adanta</i> 길들지 않은</p>
+</article><article class="su" id="an-1-32"><p class="no"><a href="#an-1-32">AN 1.32 · 길든 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>길들면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>길든</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">두 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ dantaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 단땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, dantaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 단땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Dutiyaṃ.</span><span class="hg">두띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>danta</i> 길든</p>
+</article><article class="su" id="an-1-33"><p class="no"><a href="#an-1-33">AN 1.33 · 지키지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>지키지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>지키지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">세 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ aguttaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아굿땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, aguttaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아굿땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Tatiyaṃ.</span><span class="hg">따띠양.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>agutta</i> 지키지 않은 · <i>gutta</i> 지킨</p>
+</article><article class="su" id="an-1-34"><p class="no"><a href="#an-1-34">AN 1.34 · 지킨 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>지키면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>지킨</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">네 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ guttaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 굿땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, guttaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 굿땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Catutthaṃ.</span><span class="hg">짜뚯탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>gutta</i> 지킨</p>
+</article><article class="su" id="an-1-35"><p class="no"><a href="#an-1-35">AN 1.35 · 보호하지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>보호하지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>보호하지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">다섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ arakkhitaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아락키땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, arakkhitaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아락키땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Pañcamaṃ.</span><span class="hg">빤짜망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>arakkhita</i> 보호하지 않은 · <i>rakkhita</i> 보호한</p>
+</article><article class="su" id="an-1-36"><p class="no"><a href="#an-1-36">AN 1.36 · 보호한 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>보호하면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>보호한</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">여섯 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ rakkhitaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 락키땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, rakkhitaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 락키땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Chaṭṭhaṃ.</span><span class="hg">찻탕.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>rakkhita</i> 보호한</p>
+</article><article class="su" id="an-1-37"><p class="no"><a href="#an-1-37">AN 1.37 · 단속하지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>단속하지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>단속하지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">일곱 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ asaṃvutaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아상우땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, asaṃvutaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아상우땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Sattamaṃ.</span><span class="hg">삿따망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>asaṃvuta</i> 단속하지 않은 · <i>saṃvuta</i> 단속한</p>
+</article><article class="su" id="an-1-38"><p class="no"><a href="#an-1-38">AN 1.38 · 단속한 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>단속하면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>단속한</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">여덟 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ saṃvutaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 상우땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, saṃvutaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 상우땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Aṭṭhamaṃ.</span><span class="hg">앗타망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>saṃvuta</i> 단속한</p>
+</article><article class="su" id="an-1-39"><p class="no"><a href="#an-1-39">AN 1.39 · 네 가지를 갖추지 않은 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>길들지 않고, 지키지 않고, 보호하지 않고, 단속하지 않으면</b> 이토록 <b>큰 해로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>길들지 않고, 지키지 않고, 보호하지 않고, 단속하지 않은</b> 마음은 <b>큰 해로움</b>으로 이끈다.”</p><p class="end">아홉 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ adantaṃ aguttaṃ arakkhitaṃ asaṃvutaṃ mahato anatthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 아단땅 아굿땅 아락키땅 아상우땅 마하또 아낫타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, adantaṃ aguttaṃ arakkhitaṃ asaṃvutaṃ mahato anatthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 아단땅 아굿땅 아락키땅 아상우땅 마하또 아낫타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Navamaṃ.</span><span class="hg">나와망.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>adantaṃ aguttaṃ arakkhitaṃ asaṃvutaṃ</i> 길들지 않고, 지키지 않고, 보호하지 않고, 단속하지 않은</p>
+</article><article class="su" id="an-1-40"><p class="no"><a href="#an-1-40">AN 1.40 · 네 가지를 갖춘 마음</a></p>
+<div class="ko"><p>“비구들이여, 나는 <b>길들고, 지키고, 보호하고, 단속하면</b> 이토록 <b>큰 이로움</b>으로 이끄는 것으로, 비구들이여, 마음만 한 다른 단 하나의 법도 찾아보지 못한다.</p><p>비구들이여, <b>길들고, 지키고, 보호하고, 단속한</b> 마음은 <b>큰 이로움</b>으로 이끈다.”</p><p class="end">열 번째 [경].</p></div>
+<div class="pl"><p class="row"><span class="pli">“Nāhaṃ, bhikkhave, aññaṃ ekadhammampi samanupassāmi yaṃ evaṃ dantaṃ guttaṃ rakkhitaṃ saṃvutaṃ mahato atthāya saṃvattati yathayidaṃ, bhikkhave, cittaṃ.</span><span class="hg">“나항, 빅카웨, 안냥 에까담맘삐 사마누빳사미 양 에왕 단땅 굿땅 락키땅 상우땅 마하또 앗타야 상왓따띠 야타이당, 빅카웨, 찟땅.</span></p><p class="row"><span class="pli">Cittaṃ, bhikkhave, dantaṃ guttaṃ rakkhitaṃ saṃvutaṃ mahato atthāya saṃvattatī”ti.</span><span class="hg">찟땅, 빅카웨, 단땅 굿땅 락키땅 상우땅 마하또 앗타야 상왓따띠”띠.</span></p><p class="row"><span class="pli">Dasamaṃ.</span><span class="hg">다사망.</span></p><p class="row"><span class="pli">Adantavaggo catuttho.</span><span class="hg">아단따왁고 짜뚯토.</span></p></div>
+<p class="key"><strong>핵심어</strong><i>dantaṃ guttaṃ rakkhitaṃ saṃvutaṃ</i> 길들고, 지키고, 보호하고, 단속한 · <i>Adantavaggo catuttho</i> 길들지 않음의 품이 넷째</p>
+<p class="vend">‘길들지 않음’이 넷째 품이다.</p></article></div>
+</section></div>
+<section class="rec" id="record">
+<h2 style="font-size:27px;color:var(--accent);margin:0 0 14px;padding-bottom:6px;border-bottom:2px solid var(--seal)">진도 기록</h2>
+<table class="stack"><thead><tr><th>회차</th><th>일시</th><th>범위</th><th>실제 마지막 경</th><th>다음 시작 경</th><th>원문</th></tr></thead><tbody id="rt"><tr><td data-l="회차">제1회</td><td data-l="일시">2026년 11월 28일(토)</td><td data-l="범위">AN 1.1–1.20</td><td data-l="실제 마지막 경">AN 1.20</td><td data-l="다음 시작 경">AN 1.21</td><td data-l="원문">SuttaCentral Mahāsaṅgīti</td></tr><tr><td data-l="회차">제2회</td><td data-l="일시">2026년 12월 26일(토) 예정</td><td data-l="범위">AN 1.21–1.40</td><td data-l="실제 마지막 경">법회 후 기입</td><td data-l="다음 시작 경">법회 후 기입</td><td data-l="원문">Digital Pāli Reader · 제6차 결집본(VRI)</td></tr></tbody></table>
+<div class="notes">
+<p>다음 회차는 실제로 읽은 마지막 경의 바로 다음 경에서 시작하며, 건너뛰지 않습니다.</p>
+<h4>한글 음역 읽는 법</h4>
+<p>빠알리 원문을 소리 나는 대로 한글로 옮긴 독송용 표기입니다. k·c·ṭ·t·p는 된소리(ㄲ·ㅉ·ㄸ·ㄸ·ㅃ), kh·ch·ṭh·th·ph는 거센소리(ㅋ·ㅊ·ㅌ·ㅌ·ㅍ), g·j·d·b와 gh·jh·dh·bh는 예사소리(ㄱ·ㅈ·ㄷ·ㅂ)로, v는 ‘와·위·웨’ 줄로 적었습니다. 닉가히따 ṃ(ṁ)은 받침 ㅇ, 겹자음은 앞 음절 받침으로 적습니다(cittaṃ 찟땅, bhikkhave 빅카웨). 장음(ā ī ū)은 따로 표시하지 않았으니 원문을 보며 길게 읽어 주세요.</p>
+<p>규칙에 따라 자동으로 옮긴 표기라, 실제 독송 소리와 다른 곳이 있으면 고쳐 나갑니다.</p>
+<h4>원문과 번역</h4>
+<p>제1회 빠알리 원문: <a style="color:var(--accent)" href="https://suttacentral.net/an1">SuttaCentral</a> Mahāsaṅgīti 판본(ṁ 표기).</p>
+<p>제2회 빠알리 원문: <a style="color:var(--accent)" href="https://www.digitalpalireader.online/">Digital Pāli Reader</a>(<a style="color:var(--accent)" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>)에 실린 제6차 결집본(ṃ 표기). 결집본 전자 텍스트는 Vipassana Research Institute(<a style="color:var(--accent)" href="https://tipitaka.org/">tipitaka.org</a>)가 비영리 이용으로 공개한 것이며, 경별로 나누고 한글 음역을 붙였습니다.</p>
+<p>한국어 번역, 해설 요약과 핵심어는 이 자료를 위해 빠알리에서 새로 옮기고 쓴 것입니다. ‘반떼 검토 전 초안’으로 표시한 회차는 검토를 거치며 고쳐질 수 있습니다.</p>
+</div></section>
+<footer>Sati [사띠] · Since 2018 · 회차가 끝나면 이 아카이브에 이어서 덧붙입니다.</footer>
+</main>
+<a class="top" href="#toc">↑ 목차</a>
+<script>
+{
+document.documentElement.classList.add('js');
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const el=document.getElementById(a.getAttribute('href').slice(1));if(el){e.preventDefault();el.scrollIntoView()}}));
+const B=document.body; let st={};
+try{st=JSON.parse(localStorage.getItem('sati-arc')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('sati-arc',JSON.stringify(st))}catch(e){}};
+document.querySelectorAll('input[data-l]').forEach(c=>{const k=c.dataset.l; if(st[k]===false)c.checked=false; B.classList.toggle('L-'+k,c.checked);
+ c.addEventListener('change',()=>{B.classList.toggle('L-'+k,c.checked);st[k]=c.checked;save()})});
+let fs=st.fs||19; const setfs=()=>{document.documentElement.style.setProperty('--fs',fs+'px')}; setfs();
+document.getElementById('fsm').onclick=()=>{fs=Math.max(15,fs-1);st.fs=fs;setfs();save()};
+document.getElementById('fsp').onclick=()=>{fs=Math.min(28,fs+1);st.fs=fs;setfs();save()};
+const go=n=>{const m=String(n).trim().replace(/^an\s*/i,'').match(/^(?:1\.)?(\d+)$/);const k=m?m[1]:null;const el=k&&document.getElementById('an-1-'+k);
+ if(el){el.scrollIntoView({behavior:'smooth'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}else{document.getElementById('jn').value='';document.getElementById('jn').placeholder='없는 번호'}};
+document.getElementById('jf').addEventListener('submit',e=>{e.preventDefault();go(document.getElementById('jn').value)});
+if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)setTimeout(()=>el.scrollIntoView(),50)}
+}
+</script></body></html>
